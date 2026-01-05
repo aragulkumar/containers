@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  ntfy:
+    image: binwiederhier/ntfy:latest
+    container_name: ntfy
+    command: serve
+    ports:
+      - "2586:80"
+    volumes:
+      - ./data:/var/lib/ntfy
+    restart: unless-stopped
+    networks:
+      - homelab
+
+networks:
+  homelab:
+    external: true
+
