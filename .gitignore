@@ -1,0 +1,21 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Persistent application data
+**/data/
+**/data/*
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Docker / temporary files
+*.log
+docker-compose.override.yml
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
